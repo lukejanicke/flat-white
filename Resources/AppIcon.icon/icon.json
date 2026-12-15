@@ -1,0 +1,25 @@
+{
+  "fill": { "solid": "extended-srgb:0.96000,0.93000,0.86000,1.00000" },
+  "groups": [
+    {
+      "name": "Cup and saucer",
+      "layers": [
+        {
+          "name": "Cup and saucer",
+          "image-name": "CupAndSaucer.png",
+          "fill-specializations": [
+            {
+              "appearance": "dark",
+              "value": { "solid": "extended-srgb:0.96000,0.93000,0.86000,1.00000" }
+            },
+            {
+              "appearance": "tinted",
+              "value": { "solid": "extended-srgb:1.00000,1.00000,1.00000,1.00000" }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "supported-platforms": { "squares": "shared" }
+}
